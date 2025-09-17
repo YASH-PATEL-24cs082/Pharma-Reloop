@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pharma ReLoop — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="home">
+  <!-- NAV -->
+  <header class="nav-wrap">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="Pharma ReLoop Home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#2bd18a"/></linearGradient></defs>
+          <rect x="4" y="6" rx="8" ry="8" width="40" height="36" fill="url(#g1)"></rect>
+          <path d="M14 24h20" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path>
+          <path d="M24 14v20" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-text">Pharma ReLoop</span>
+      </a>
+
+      <nav class="nav" role="navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="how-it-works.html" class="nav-link">How it works</a>
+        <a href="business.html" class="nav-link">Business</a>
+        <a href="impact.html" class="nav-link">Impact</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-left">
+          <h1 class="title">From pharma waste — to a circular economy</h1>
+          <p class="subtitle">Pharma ReLoop collects expired medicines and packaging, converts them into resources, and rewards citizens — all with safe, compliant processes and profitable unit economics.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="how-it-works.html">See how it works</a>
+            <a class="btn btn-ghost" href="impact.html">Impact numbers</a>
+          </div>
+
+          <ul class="quick-features">
+            <li><span class="dot green"></span> QR-enabled drop boxes</li>
+            <li><span class="dot green"></span> Reverse logistics + local jobs</li>
+            <li><span class="dot green"></span> Recovered APIs & recycled pellets</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <!-- stylized info card (no images) -->
+          <div class="card glass">
+            <div class="card-top">
+              <div>
+                <small>Pilot target</small>
+                <strong class="mono" id="count-waste">0</strong>
+                <small class="muted">tons collected / year</small>
+              </div>
+              <div class="badge">Green Pharmacy</div>
+            </div>
+
+            <div class="card-visual">
+              <!-- abstract shapes -->
+              <svg viewBox="0 0 200 120" class="visual-svg" aria-hidden>
+                <defs>
+                  <linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#2bd18a"/></linearGradient>
+                </defs>
+                <rect x="8" y="20" rx="8" ry="8" width="78" height="40" fill="rgba(255,255,255,0.06)"/>
+                <rect x="114" y="8" rx="10" ry="10" width="78" height="60" fill="url(#vg)"/>
+                <circle cx="50" cy="90" r="14" fill="rgba(255,255,255,0.04)"/>
+                <rect x="110" y="78" rx="6" ry="6" width="64" height="24" fill="rgba(255,255,255,0.03)"/>
+              </svg>
+            </div>
+
+            <div class="card-stats">
+              <div><small>Recycled</small><strong id="count-plastic">0</strong><small class="muted">tons / yr</small></div>
+              <div><small>Citizens</small><strong id="count-users">0</strong><small class="muted">engaged</small></div>
+              <div><small>CO₂ saved</small><strong id="count-co2">0</strong><small class="muted">tons</small></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE PROPS -->
+    <section class="section features">
+      <div class="container">
+        <h2 class="section-title">Why Pharma ReLoop</h2>
+        <div class="grid-3">
+          <div class="feature-card">
+            <div class="icon-circle">01</div>
+            <h3>Public health first</h3>
+            <p>Stop unsafe disposal. Reduce antibiotic contamination and health hazards.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon-circle">02</div>
+            <h3>Circular revenue</h3>
+            <p>Sell recycled plastic & recovered chemicals — pharma pays for compliance.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon-circle">03</div>
+            <h3>Citizen engagement</h3>
+            <p>Gamified rewards — GreenPoints redeemable at partner pharmacies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK FLOW -->
+    <section class="section flow">
+      <div class="container">
+        <h2 class="section-title">Quick Process Flow</h2>
+        <ol class="flow-list">
+          <li><strong>Collection</strong> — QR drop boxes at pharmacies & hospitals</li>
+          <li><strong>Pickup</strong> — local gig partners collect & deliver</li>
+          <li><strong>Sort & Recover</strong> — plastics, APIs, sharps handled safely</li>
+          <li><strong>Monetize</strong> — sell pellets, chemicals; subscriptions & CSR</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA FOOTER -->
+    <section class="section cta-hero">
+      <div class="container cta-grid">
+        <div>
+          <h3>Pitch ready. Pilot ready.</h3>
+          <p>Bring Pharma ReLoop to your campus, city, or institution — we will set up drop boxes and run a 6–12 month pilot with full reports.</p>
+        </div>
+        <div>
+          <a class="btn btn-xl" href="contact.html">Request a pilot</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Pharma ReLoop</strong>
+        <p class="muted">Turning pharma waste into resources — built for Pharmathon.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="impact.html">Impact</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="muted">© 2025 Pharma ReLoop</div>
+    </div>
+  </footer>
+</body>
+</html>

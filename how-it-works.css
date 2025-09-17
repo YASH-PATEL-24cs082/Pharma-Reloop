@@ -1,0 +1,145 @@
+/* GENERAL RESET + FONTS */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f8fafc;
+  color: #111;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVIGATION */
+.nav-wrap {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+.nav .nav-link {
+  margin: 0 12px;
+  font-weight: 500;
+  color: #444;
+  transition: color 0.3s;
+}
+.nav .nav-link:hover,
+.nav .nav-link.is-active {
+  color: #06b6d4;
+}
+
+/* HERO MINI SECTION */
+.hero-mini {
+  padding: 60px 20px 40px;
+  text-align: center;
+  background: #f0f9ff;
+}
+.hero-mini .section-title {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+.hero-mini .lead {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* TIMELINE STEPS */
+.steps .timeline {
+  max-width: 800px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+  padding-left: 40px;
+}
+.steps .timeline::before {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #06b6d4;
+  border-radius: 2px;
+}
+.step {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  position: relative;
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: all 0.6s ease-out;
+}
+.step.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+.step-num {
+  width: 32px;
+  height: 32px;
+  background: #06b6d4;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+  margin-top: 4px;
+}
+.step-body h3 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+  color: #111;
+}
+.step-body p {
+  margin: 0;
+  color: #555;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #fff;
+  padding: 40px 20px;
+  margin-top: 40px;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.08);
+}
+.footer-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer-links a {
+  display: block;
+  margin-bottom: 6px;
+  color: #444;
+  transition: color 0.3s;
+}
+.footer-links a:hover {
+  color: #06b6d4;
+}
+.muted {
+  color: #777;
+  font-size: 0.9rem;
+}

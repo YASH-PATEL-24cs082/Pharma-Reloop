@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Pharma ReLoop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+  <script defer src="contact.js"></script>
+</head>
+<body data-page="contact">
+  <header class="nav-wrap">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="brand-text">Pharma ReLoop</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link is-active">Contact</a>
+        <a href="index.html" class="nav-cta">Request pilot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero-mini">
+      <div class="container">
+        <h1 class="section-title">Get in touch</h1>
+        <p class="lead">Want a pilot, partnership, or investor demo? Fill this form and we’ll contact you.</p>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="container contact-grid">
+        <form id="contactForm" class="form-card">
+          <label>
+            <span>Name</span>
+            <input id="c-name" type="text" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input id="c-email" type="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Organization</span>
+            <input id="c-org" type="text" placeholder="Pharmacy / NGO / College">
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea id="c-msg" rows="5" placeholder="Short message..." required></textarea>
+          </label>
+          <div class="form-row">
+            <button type="submit" class="btn btn-primary">Send request</button>
+            <button type="button" id="demoFill" class="btn btn-ghost">Fill demo data</button>
+          </div>
+          <p class="muted small">This is a static demo — connect to EmailJS/Formspree or your backend for live submissions.</p>
+        </form>
+
+        <aside class="card info-card">
+          <h3>Contact Info</h3>
+          <p><strong>Email:</strong> hello@pharmareloop.org</p>
+          <p><strong>Phone:</strong> +91 99999 99999</p>
+          <h4>Why pilot?</h4>
+          <p>Local pilot includes deployment, pickups, a public awareness drive, and a final impact report for judges/investors.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Pharma ReLoop</strong><p class="muted">Built for Pharmathon</p></div>
+      <div class="footer-links"><a href="about.html">About</a><a href="impact.html">Impact</a></div>
+      <div class="muted">© 2025 Pharma ReLoop</div>
+    </div>
+  </footer>
+</body>
+</html>

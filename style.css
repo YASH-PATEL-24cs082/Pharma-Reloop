@@ -1,0 +1,408 @@
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #06b6d4;
+  --green: #2bd18a;
+  --dark: #1a1a1a;
+  --light: #f9f9f9;
+  --gray: #666;
+  --muted: #999;
+  --radius: 12px;
+  --shadow: 0 4px 15px rgba(0,0,0,0.08);
+  --font: "Inter", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* ---------- NAVBAR ---------- */
+.nav-wrap {
+  background: white;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--dark);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-link, .nav-cta {
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--dark);
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--blue);
+}
+
+.nav-cta {
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.nav-cta:hover {
+  opacity: 0.9;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  padding: 4rem 1.5rem;
+  background: linear-gradient(120deg, var(--blue), var(--green));
+  color: white;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-left {
+  flex: 1 1 500px;
+}
+
+.hero-left .title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero-left .subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary {
+  background: white;
+  color: var(--blue);
+}
+
+.btn-ghost {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.quick-features {
+  list-style: none;
+  margin-top: 1rem;
+  color: rgba(255,255,255,0.9);
+}
+
+.quick-features li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.green {
+  background: var(--green);
+}
+
+/* ---------- HERO CARD ---------- */
+.hero-right {
+  flex: 1 1 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.card.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  width: 100%;
+  max-width: 380px;
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.card-top small {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.mono {
+  font-family: monospace;
+  font-size: 1.4rem;
+}
+
+.badge {
+  background: white;
+  color: var(--blue);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.card-visual {
+  margin: 1rem 0;
+}
+
+.visual-svg {
+  width: 100%;
+  height: auto;
+}
+
+.card-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: center;
+}
+
+.card-stats div {
+  flex: 1;
+}
+
+.card-stats small {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+/* ---------- SECTIONS ---------- */
+.section {
+  padding: 4rem 1.5rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ---------- FEATURES ---------- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: 1rem;
+}
+
+/* ---------- FLOW LIST ---------- */
+.flow-list {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.flow-list li {
+  margin-bottom: 1rem;
+}
+
+/* ---------- CTA ---------- */
+.cta-hero {
+  background: linear-gradient(120deg, var(--green), var(--blue));
+  color: white;
+  text-align: center;
+  border-radius: var(--radius);
+}
+
+.cta-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-xl {
+  background: white;
+  color: var(--blue);
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+  background: #111;
+  color: white;
+  padding: 2rem 1.5rem;
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-links a {
+  color: white;
+  margin-right: 1rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: var(--green);
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .cta-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav {
+    display: none; /* toggleable menu JS can handle */
+  }
+
+  .nav-toggle {
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .nav-toggle span,
+  .nav-toggle span::before,
+  .nav-toggle span::after {
+    content: "";
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--dark);
+    margin: 5px;
+  }
+}
